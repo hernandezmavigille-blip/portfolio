@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About — Mavigille Hernandez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-logo"><a href="{% url 'portfolio:home' %}" style="text-decoration:none;color:inherit"></a></div>
+    <ul class="nav-links">
+      <li><a href="{% url 'portfolio:home' %}" class="nav-link">Home</a></li>
+      <li><a href="{% url 'portfolio:about' %}" class="nav-link active">About</a></li>
+    </ul>
+  </nav>
+  <section style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:6rem 2rem 4rem">
+    <div style="max-width:700px;text-align:center">
+      <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);color:var(--cream);margin-bottom:1.5rem">About <em>Mavigille</em></h1>
+      <p style="color:var(--cream-muted);font-size:1.1rem;line-height:1.8;margin-bottom:2rem">Student at Negros Oriental State University with a passion for Python and Django web development. Currently pursuing excellence in technology and software development.</p>
+      <a href="{% url 'portfolio:home' %}" class="btn-primary">← Back to Portfolio</a>
+    </div>
+  </section>
+  <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>

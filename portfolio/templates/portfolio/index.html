@@ -1,0 +1,335 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mavigille Hernandez — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+<body>
+
+  <!-- ═══ CURSOR ═══ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ═══ NAV ═══ -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo"></div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mob-link">Home</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#certifications" class="mob-link">Certifications</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-text">PORTFOLIO</div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="hero-tag reveal-up">Student · Developer · Creator</p>
+        <h1 class="hero-name reveal-up">
+          <span class="name-first">Mavigille</span>
+          <em class="name-last">Hernandez</em>
+        </h1>
+        <p class="hero-school reveal-up">Negros Oriental State University</p>
+        <p class="hero-desc reveal-up">Passionate about Python development, web technologies, and creating elegant digital experiences. Currently studying and building real-world skills.</p>
+        <div class="hero-cta reveal-up">
+          <a href="#about" class="btn-primary">Explore My Work</a>
+          <a href="#contact" class="btn-outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-photo reveal-right">
+        <div class="photo-frame">
+          <div class="photo-border-anim"></div>
+          <img src="{% static 'images/profile.jpg' %}" alt="Mavigille Hernandez" class="profile-img" />
+          <div class="photo-accent">Python Dev</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about" class="about">
+    <div class="section-container">
+      <div class="section-label reveal-up">01 — About Me</div>
+      <div class="about-grid">
+        <div class="about-left reveal-left">
+          <h2 class="section-title">Who I <em>Am</em></h2>
+          <p class="about-body">I'm <strong>Mavigille Hernandez</strong>, a dedicated student at <strong>Negros Oriental State University</strong> with a genuine passion for technology and software development. I believe in learning by building — turning concepts into working code.</p>
+          <p class="about-body">My journey started with Python, and it has grown into a deep love for programming, problem-solving, and creating applications that make an impact. I'm committed to continuous growth and excellence in every project I take on.</p>
+          <div class="about-facts">
+            <div class="fact">
+              <span class="fact-num">2+</span>
+              <span class="fact-label">Certifications</span>
+            </div>
+            <div class="fact">
+              <span class="fact-num">PH</span>
+              <span class="fact-label">Based in Negros</span>
+            </div>
+            <div class="fact">
+              <span class="fact-num">NORSU</span>
+              <span class="fact-label">University</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-right reveal-right">
+          <div class="about-card">
+            <div class="card-icon">🎓</div>
+            <h3>Education</h3>
+            <p>Negros Oriental State University</p>
+            <span class="card-sub">Current Student</span>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">🐍</div>
+            <h3>Core Skill</h3>
+            <p>Hands-on Coding with Python</p>
+            <span class="card-sub">Fundamentals to Web Dev</span>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">🌐</div>
+            <h3>Framework</h3>
+            <p>Django Web Development</p>
+            <span class="card-sub">Backend & Full Stack</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section id="skills" class="skills">
+    <div class="section-container">
+      <div class="section-label reveal-up">02 — Technical Skills</div>
+      <h2 class="section-title reveal-up">I <em>Create</em> With</h2>
+      <div class="skills-grid">
+        <div class="skill-category reveal-up">
+          <h3 class="skill-cat-title">Languages</h3>
+          <div class="skill-bar-group">
+            <div class="skill-item">
+              <div class="skill-meta"><span>Python</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>HTML5 / CSS3</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>JavaScript</span><span>65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category reveal-up" style="animation-delay:.1s">
+          <h3 class="skill-cat-title">Frameworks & Tools</h3>
+          <div class="skill-bar-group">
+            <div class="skill-item">
+              <div class="skill-meta"><span>Django</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>Git / GitHub</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span>SQLite / Databases</span><span>65%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category reveal-up" style="animation-delay:.2s">
+          <h3 class="skill-cat-title">Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Fast Learner</span>
+            <span class="skill-tag">Attention to Detail</span>
+            <span class="skill-tag">Team Collaboration</span>
+            <span class="skill-tag">Communication</span>
+            <span class="skill-tag">Time Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS ═══ -->
+  <section id="certifications" class="certifications">
+    <div class="section-container">
+      <div class="section-label reveal-up">03 — Education & Certifications</div>
+      <h2 class="section-title reveal-up"><em>Certified</em> & Trained</h2>
+      <div class="cert-grid">
+
+        <div class="cert-card reveal-up">
+          <div class="cert-badge">COMPLETED</div>
+          <div class="cert-img-wrap">
+            <img src="{% static 'images/certificate.jpg' %}" alt="Python Skill Up Certificate by GeeksforGeeks" class="cert-img" />
+            <div class="cert-overlay">
+              <span>View Certificate</span>
+            </div>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">GeeksforGeeks × NationSkillUp</span>
+            <h3 class="cert-title">Python Skill Up</h3>
+            <p class="cert-desc">Successfully completed the Python Skill Up course — awarded in recognition of dedication, consistency, and successful completion.</p>
+            <div class="cert-meta">
+              <span class="cert-tag">Python</span>
+              <span class="cert-tag">Online Course</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up" style="animation-delay:.15s">
+          <div class="cert-badge cert-badge--blue">IN PROGRESS</div>
+          <div class="cert-img-wrap cert-placeholder">
+            <div class="cert-placeholder-inner">
+              <span>🌐</span>
+              <p>Django Web Dev</p>
+            </div>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Self-Directed Learning</span>
+            <h3 class="cert-title">Django Basics & Web Development</h3>
+            <p class="cert-desc">Hands-on learning through tutorials and practical projects covering Django fundamentals, MVC architecture, and full-stack web development.</p>
+            <div class="cert-meta">
+              <span class="cert-tag">Django</span>
+              <span class="cert-tag">Web Dev</span>
+              <span class="cert-tag">Backend</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up" style="animation-delay:.3s">
+          <div class="cert-badge cert-badge--gold">FUNDAMENTALS</div>
+          <div class="cert-img-wrap cert-placeholder">
+            <div class="cert-placeholder-inner">
+              <span>🐍</span>
+              <p>Python Fundamentals</p>
+            </div>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">Online Course Platform</span>
+            <h3 class="cert-title">Python Fundamentals</h3>
+            <p class="cert-desc">Comprehensive online course covering Python basics, data structures, functions, OOP, and real-world coding applications.</p>
+            <div class="cert-meta">
+              <span class="cert-tag">Python</span>
+              <span class="cert-tag">OOP</span>
+              <span class="cert-tag">Data Structures</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="contact">
+    <div class="section-container">
+      <div class="section-label reveal-up">04 — Get In Touch</div>
+      <h2 class="section-title reveal-up">Let's <em>Connect</em></h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-intro">I'm always open to new opportunities, collaborations, or just a friendly chat about technology. Don't hesitate to reach out!</p>
+          <div class="contact-items">
+            <a href="mailto:hernandezmavigille@gmail.com" class="contact-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">hernandezmavigille@gmail.com</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Negros Oriental, Philippines</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🎓</div>
+              <div>
+                <span class="contact-label">University</span>
+                <span class="contact-value">Negros Oriental State University</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✓</div>
+            <h3>Message Sent!</h3>
+            <p>Thank you! I'll get back to you soon.</p>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            {% csrf_token %}
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Full Name" required />
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+              <span class="form-error" id="subjectError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here..." rows="5" required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loader">Sending...</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-name">Mavigille Hernandez</p>
+      <p class="footer-copy">© 2026 · Built with Django · Negros Oriental, Philippines</p>
+      <div class="footer-links">
+        <a href="mailto:hernandezmavigille@gmail.com">Email</a>
+        <a href="#hero">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>
